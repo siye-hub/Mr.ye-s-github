@@ -12,3 +12,7 @@ Desktop.ini
 *~
 .vscode/
 .idea/
+
+# 第三方游戏（体积过大）
+子弹安魂曲/
+extracted_assets/
